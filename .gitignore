@@ -1,0 +1,26 @@
+# Environment Variables (CRITICAL)
+.env
+*.env
+**/.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Vector Databases and Models
+*.faiss
+custom_index/
+*.sqlite
+gateway_v7.db
+
+# Misc
+.DS_Store
+*.egg-info/
+uv.lock
